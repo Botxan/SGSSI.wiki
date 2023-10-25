@@ -1,1 +1,1 @@
-Test
+Welcome to the wiki of the programs developed in the SGSSI course. Here you will find a simple manual of use of the programs included in the repository code.
