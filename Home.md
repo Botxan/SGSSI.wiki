@@ -8,3 +8,9 @@ Navigate through the sidebar
 
 # Compile
 Each of the programs is included in a directory along with a `compile.sh` file. You can run the latter to compile the program in the current directory.
+
+# Parallel programs
+Some programs have been developed to run in parallel with OpenMP. To set the number of threads to use, the environment variable OMP_NUM_THREADS must be changed:
+```
+export OMP_NUM_THREADS=<number of threads>
+```
