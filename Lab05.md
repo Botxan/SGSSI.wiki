@@ -19,6 +19,9 @@ Usage:
 ```
 
 ## `same_file_and_0_prefix`
+Taking as input two text files, it obtains as output the result of checking these two conditions:
+- The second of the two input text files starts with exactly the same contents as the first, followed by a line with the characteristics specified for `PoW_first_zero`.
+- The SHA-256 digest of the second file in hex version is prefixed with a sequence of 0's
 
 Usage:
 ```
