@@ -4,5 +4,7 @@
   <p align="center"><i>Simple manuals of use of the programs included in the repository code.</i></p>
 </div>
 
+Navigate through the sidebar
+
 # Compile
 Each of the programs is included in a directory along with a `compile.sh` file. You can run the latter to compile the program in the current directory.
