@@ -7,7 +7,7 @@ Given an input file, obtains an output file that meets the following conditions:
 
 Usage:
 ```
-./PoW_first_zero <input file> <output file>
+./PoW_first_zero <input_file> <output_file> <hex_id> <requested_ehuskoins>
 ```
 
 ## `PoW_max_zero_prefix_in_one_minute`
@@ -15,7 +15,7 @@ It does exactly the same as the `PoW_first_zero` program and also obtains the SH
 
 Usage:
 ```
-./PoW_max_zero_prefix_in_one_minute <input file> <output file>
+./PoW_max_zero_prefix_in_one_minute <input_file> <output_file> <hex_id> <requested_ehuskoins>
 ```
 
 ## `same_file_and_0_prefix`
